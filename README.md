@@ -1,12 +1,8 @@
-**Group Members:
-Gastador, Bejy Jhon P.
-Belarmino, Jeo P.**
 
 
 
-# **Group Members:
-Gastador, Bejy Jhon P.
-Belarmino, Jeo P.** Employee Management System (Template)
+
+# **Group Members: Gastador, Bejy Jhon P. Belarmino, Jeo P.** - Employee Management System (Template)
 A starter template built with **React**, **TypeScript**, **Vite**, **Chakra UI v3**, **React Router DOM**, and **Supabase** (`@/*` path alias preconfigured).
 ---
 Feel free to redesign the entire interface.
